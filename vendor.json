@@ -4,7 +4,7 @@
       "name": "mattpocock-skills",
       "source": "https://github.com/mattpocock/skills.git",
       "ref": "main",
-      "commit": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "commit": "adadb05629fd2a12717e1db6b4aa698116b6c3c9",
       "layout": "skills",
       "license": "skills/LICENSE-mattpocock-skills",
       "items": [
@@ -41,7 +41,7 @@
         "code-review": "a8ef561571acbb611de8ff19ba6da75b197c63a8",
         "codebase-design": "4cbe1c131e1ea54109cb1e4e5f3c505810db6606",
         "diagnosing-bugs": "5fdd6cc53385395441910b026c72d71768e993d4",
-        "domain-modeling": "ea30ee454ba264543dbe40737973b1a5afb9f0e6",
+        "domain-modeling": "e6ad07cda2c7debcb9cdcf796d6101898b4eb158",
         "grill-me": "3df14e2d3a89459bf300614be9247e3ce74798f8",
         "grill-with-docs": "eedaf2562c83155115e9c649fa3ecaac2e10e81d",
         "grilling": "f551b6e0d219fdda0b6abf277f8f915b3127d1e9",
@@ -53,12 +53,12 @@
         "prototype": "e41d92e171f074a2b6887d8f6faca4a15c83d1ca",
         "research": "2f8f36af48796faed5c687c75bb650071631a984",
         "retro": "335c1862a43da9d629abafdb79ca0c0de118be08",
-        "setup-matt-pocock-skills": "b644b684781fd5baae57f6be000a180a4d4448d7",
+        "setup-matt-pocock-skills": "edea9f8e67fbcf585ec0f84af6bc9b9f2eadd83f",
         "tdd": "667dbdd00c09d0e2189e082986e6a4d61a67c2a6",
         "teach": "3fd617b610e59acbb99644de1ef37e394ff53cd1",
         "to-questionnaire": "46dfbeeba12a9e52eef446676f42e7551023d9a9",
         "to-spec": "136b9651747cfccbfbb7c50a6b0dfb757e7547d2",
-        "to-tickets": "2dee20ad722a31c04ededf9f2d83842473573045",
+        "to-tickets": "bf9012dd0781987ec693a52e3820f0dffc954824",
         "triage": "4cb951d62ecccaed601cdc5f9a1b7b3d8a799635",
         "wait-what": "c8b050e6b8c711be1a9008ceacb2126914f0763e",
         "wayfinder": "25da74eadc3e388b2f2a2cc716f3d44b2fb9dfe0",
@@ -70,7 +70,7 @@
       "name": "cc-millz",
       "source": "https://github.com/Millon15/cc-millz.git",
       "ref": "master",
-      "commit": "17454c5067ef2efc7cc7c61ac4af6a94dd5c4024",
+      "commit": "fcdd6a46e15ef3670a8e4d93655680c76bc33918",
       "layout": "plugins",
       "license": "plugins/LICENSE-cc-millz",
       "items": [
@@ -79,16 +79,16 @@
         "toolsmith"
       ],
       "hashes": {
-        "codex-delegation": "2d09bf0bcd03582b37f4c258313e6d605e489c22",
+        "codex-delegation": "bddd32f8ec52aec84b700e75d45f36501f605794",
         "security-audit": "9fab841372786f1bc1ecae39933dba272693ff85",
-        "toolsmith": "bdf72b16eeb37eaf91ea8ad1b76426fbafaaa223"
+        "toolsmith": "d6e46847ab3961a7e90550a742ae434566971aa9"
       }
     },
     {
       "name": "make-interfaces-feel-better",
       "source": "https://github.com/jakubkrehel/make-interfaces-feel-better.git",
       "ref": "main",
-      "commit": "35545ea1512ad59fa463e6b1f95ca9c052981fe6",
+      "commit": "6d9f2f1df10e8ce2ae1708598a73b0506fb98794",
       "layout": "skills",
       "license": "skills/LICENSE-make-interfaces-feel-better",
       "items": [
