@@ -4,7 +4,7 @@
       "name": "mattpocock-skills",
       "source": "https://github.com/mattpocock/skills.git",
       "ref": "main",
-      "commit": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "commit": "665a2d04a818b88e57e5f535f958794134857c25",
       "layout": "skills",
       "license": "skills/LICENSE-mattpocock-skills",
       "items": [
@@ -37,32 +37,32 @@
         "writing-for-agents"
       ],
       "hashes": {
-        "ask-matt": "d6a0d9bf3cdc78cbfcbd6466ac5fd3deffb52877",
-        "code-review": "a8ef561571acbb611de8ff19ba6da75b197c63a8",
+        "ask-matt": "5335e4c6f4d929dbc85083247dab246859da1f8b",
+        "code-review": "a9a6c457e738cf5761263878fb5a85c80b464b62",
         "codebase-design": "4cbe1c131e1ea54109cb1e4e5f3c505810db6606",
         "diagnosing-bugs": "5fdd6cc53385395441910b026c72d71768e993d4",
-        "domain-modeling": "ea30ee454ba264543dbe40737973b1a5afb9f0e6",
+        "domain-modeling": "6e2e1a485c9806f700102f7da1a5b0fa8a851dda",
         "grill-me": "3df14e2d3a89459bf300614be9247e3ce74798f8",
         "grill-with-docs": "eedaf2562c83155115e9c649fa3ecaac2e10e81d",
-        "grilling": "f551b6e0d219fdda0b6abf277f8f915b3127d1e9",
-        "handoff": "ce24892bd2d4b9e7fd5ac9b95c03175e18bef388",
-        "implement": "4804b466ab26c9b9d8d42917547db133d1f20a9f",
-        "implement-spec": "407c196f5c88af53c71efc8f31ee37c02dbb12e7",
-        "improve-codebase-architecture": "587147dd230da299cc5e84971cb0a33f6676f8a6",
+        "grilling": "0c1baffd5df8c711b6cb2c68948d671fbfa745fb",
+        "handoff": "44fecd2acde867438e5373f50921487af6313a83",
+        "implement": "32be9fae74e687e927c5ed2c7ebe72e8ba40180b",
+        "implement-spec": "6f66ee87766755135eb224aa763bfdd1ab8d6474",
+        "improve-codebase-architecture": "613f044467ff738b3478f4bf1cdd876f34db7f74",
         "pr": "00b896d811adffad747c7ca30078d909d60c7f93",
-        "prototype": "e41d92e171f074a2b6887d8f6faca4a15c83d1ca",
+        "prototype": "8772a89f74943327faafd692747b6cd778af7cca",
         "research": "2f8f36af48796faed5c687c75bb650071631a984",
-        "retro": "335c1862a43da9d629abafdb79ca0c0de118be08",
-        "setup-matt-pocock-skills": "b644b684781fd5baae57f6be000a180a4d4448d7",
-        "tdd": "667dbdd00c09d0e2189e082986e6a4d61a67c2a6",
-        "teach": "3fd617b610e59acbb99644de1ef37e394ff53cd1",
+        "retro": "b7bdff12ff1cf78179978ea0d316cff643b0cbc7",
+        "setup-matt-pocock-skills": "c85acd4903824897834415e21a54643ca9b9c4c9",
+        "tdd": "c1721392e602fd19c205036c1e79a375ffca7690",
+        "teach": "7ae07617979cbb2ad1a90bc4668c2f4f60538e30",
         "to-questionnaire": "46dfbeeba12a9e52eef446676f42e7551023d9a9",
         "to-spec": "136b9651747cfccbfbb7c50a6b0dfb757e7547d2",
-        "to-tickets": "2dee20ad722a31c04ededf9f2d83842473573045",
+        "to-tickets": "bf9012dd0781987ec693a52e3820f0dffc954824",
         "triage": "4cb951d62ecccaed601cdc5f9a1b7b3d8a799635",
         "wait-what": "c8b050e6b8c711be1a9008ceacb2126914f0763e",
-        "wayfinder": "25da74eadc3e388b2f2a2cc716f3d44b2fb9dfe0",
-        "wizard": "e396d3ba97c723a78ffd350fb14a3c409137b306",
+        "wayfinder": "1ff04a2f61432554ac7cac676c0b01e682474dd6",
+        "wizard": "937925e7d23471881ab9cdd0c04cc61af9c36a4d",
         "writing-for-agents": "ad2925850efb8973a72d2e666f7a975f9a2d4a9b"
       }
     },
@@ -70,7 +70,7 @@
       "name": "cc-millz",
       "source": "https://github.com/Millon15/cc-millz.git",
       "ref": "master",
-      "commit": "17454c5067ef2efc7cc7c61ac4af6a94dd5c4024",
+      "commit": "6cb9d422f507ae0373ed8525c2d73e5ea990e2e6",
       "layout": "plugins",
       "license": "plugins/LICENSE-cc-millz",
       "items": [
@@ -79,16 +79,16 @@
         "toolsmith"
       ],
       "hashes": {
-        "codex-delegation": "2d09bf0bcd03582b37f4c258313e6d605e489c22",
+        "codex-delegation": "bddd32f8ec52aec84b700e75d45f36501f605794",
         "security-audit": "9fab841372786f1bc1ecae39933dba272693ff85",
-        "toolsmith": "bdf72b16eeb37eaf91ea8ad1b76426fbafaaa223"
+        "toolsmith": "d6e46847ab3961a7e90550a742ae434566971aa9"
       }
     },
     {
       "name": "make-interfaces-feel-better",
       "source": "https://github.com/jakubkrehel/make-interfaces-feel-better.git",
       "ref": "main",
-      "commit": "35545ea1512ad59fa463e6b1f95ca9c052981fe6",
+      "commit": "10f53d8368fdb7c28c3116ce33dc337d29a3e034",
       "layout": "skills",
       "license": "skills/LICENSE-make-interfaces-feel-better",
       "items": [
